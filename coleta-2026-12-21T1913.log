@@ -1,0 +1,11 @@
+
+=== Câmara dos Deputados ===
+Câmara: lista de deputados em exercício
+  ERRO em camara: fetch failed
+
+=== Senado Federal ===
+Senado: senadores em exercício
+  ERRO em senado: fetch failed
+Tipos não mapeados (top 25): []
+
+Pronto: 593 parlamentares (4 sem score). Saída em public/data/
